@@ -1,0 +1,1 @@
+emp_file = "D:/Masters in AI/Projects-Done-in-Python/OpsNexus (Project 1)/data/employees.txt"
